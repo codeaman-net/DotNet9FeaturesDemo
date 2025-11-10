@@ -1,0 +1,14 @@
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/bin/Debug/net9.0/DotNet9FeaturesDemo
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/bin/Debug/net9.0/DotNet9FeaturesDemo.deps.json
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/bin/Debug/net9.0/DotNet9FeaturesDemo.runtimeconfig.json
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/bin/Debug/net9.0/DotNet9FeaturesDemo.dll
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/bin/Debug/net9.0/DotNet9FeaturesDemo.pdb
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.AssemblyInfoInputs.cache
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.AssemblyInfo.cs
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.csproj.CoreCompileInputs.cache
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.dll
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/refint/DotNet9FeaturesDemo.dll
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.pdb
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/DotNet9FeaturesDemo.genruntimeconfig.cache
+/Users/kemalkarahan/Projects/DotNet9FeaturesDemo/obj/Debug/net9.0/ref/DotNet9FeaturesDemo.dll
